@@ -122,3 +122,20 @@ Here are the references and source code origins of the algorithms in this reposi
 | Path-Tree | Jin R, Xiang Y, Ruan N, et al. Efficiently answering reachability queries on very large directed graphs[C]//Proceedings of the 2008 ACM SIGMOD international conference on Management of data. 2008: 595-608.<br />Jin R, Ruan N, Xiang Y, et al. Path-tree: An efficient reachability indexing scheme for large directed graphs[J]. ACM Transactions on Database Systems (TODS), 2011, 36(1): 1-44. | [Author Homepage](https://www.cs.kent.edu/%7Enruan/soft.html) |
 | PLL       | Yano Y, Akiba T, Iwata Y, et al. Fast and scalable reachability queries on graphs by pruned labeling with landmarks and paths[C]//Proceedings of the 22nd ACM international conference on Information & Knowledge Management. 2013: 1601-1606. | [GitHub](https://github.com/y3eadgbe/PrunedLabeling)         |
 | TOL       | Zhu A D, Lin W, Wang S, et al. Reachability queries on large dynamic graphs: a total order approach[C]//Proceedings of the 2014 ACM SIGMOD international conference on Management of data. 2014: 1323-1334. | [SourceForge](https://sourceforge.net/projects/totalorderlabeling/files/) |
+
+## Citation
+
+If you use RE-toy or its benchmarks, please cite the [paper](https://doi.org/10.1007/s11704-025-50122-8).
+
+```bibtex
+@article{kang2026reachability,
+  author  = {Kang, Hu-Quan and Wang, Xing-Li and Jin, Zhou-Yang and Ding, Yu-Ang and Liu, Yi-Ming and Fu, Luo-Yi and Ding, Jia-Xin and Wang, Xin-Bing},
+  title   = {Reachability-state encoding: bridging tradeoffs between the minimal storage and the fastest query for reachability query},
+  journal = {Frontiers of Computer Science},
+  year    = {2026},
+  volume  = {20},
+  number  = {10},
+  pages   = {2010502},
+  doi     = {10.1007/s11704-025-50122-8}
+}
+```
